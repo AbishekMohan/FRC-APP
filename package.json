@@ -1,0 +1,10 @@
+{
+  "name": "robotify-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix prisma-landing & npm run dev --prefix \"APP/dashboard-pwa (3)\"",
+    "build": "npm run build --prefix prisma-landing && npm run build --prefix \"APP/dashboard-pwa (3)\"",
+    "start": "npm run preview --prefix prisma-landing & npm run start --prefix \"APP/dashboard-pwa (3)\""
+  }
+}
